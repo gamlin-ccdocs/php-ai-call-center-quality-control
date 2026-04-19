@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/ai-call-center-quality-control",
+    "description": "How AI Is Changing Call Center Quality Control (And Why Most Centers Are Still Stuck in 2015)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "call",
+        "center",
+        "quality",
+        "control"
+    ],
+    "homepage": "https://vicistack.com/blog/ai-call-center-quality-control/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\AiCallCenterQualityControl\\": "src/"
+        }
+    }
+}
